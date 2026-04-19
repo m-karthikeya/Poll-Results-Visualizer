@@ -1,0 +1,26 @@
+# Python cache
+__pycache__
+.pyc
+.pyo
+.pyd
+
+# Virtual environment
+venv
+env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs
+.log
+
+# VS Code
+.vscode
+
+# Data files (optional)
+# Uncomment if you don’t want to upload data
+# data.csv
